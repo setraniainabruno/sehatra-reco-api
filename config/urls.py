@@ -14,9 +14,28 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
-from django.contrib import admin
-from django.urls import path
+from django.conf import settings
+from django.urls import include, path
+from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
+from rest_framework.permissions import AllowAny
+
+from recommender.presentation.rest.views import HealthView
+
+
+def docs_urlpatterns(enabled: bool) -> list:
+    """OpenAPI schema + Swagger UI + ReDoc. Public (the schema contains no data), switchable."""
+    if not enabled:
+        return []
+    public = {"authentication_classes": [], "permission_classes": [AllowAny]}
+    return [
+        path("api/schema/", SpectacularAPIView.as_view(**public), name="schema"),
+        path("api/docs/", SpectacularSwaggerView.as_view(url_name="schema", **public), name="swagger-ui"),
+        path("api/redoc/", SpectacularRedocView.as_view(url_name="schema", **public), name="redoc"),
+    ]
+
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+    path("health/", HealthView.as_view(), name="health"),
+    path("api/v1/", include("recommender.presentation.rest.urls")),
+    *docs_urlpatterns(settings.API_DOCS_ENABLED),
 ]

@@ -1,0 +1,275 @@
+{
+  "catalog": [
+    {
+      "id": "concert-a",
+      "title": "Concert A",
+      "description": "Grand concert de salegy avec Rakoto Band, énergie et danse.",
+      "type": "concert",
+      "genres": [
+        "salegy"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [
+        "Rakoto Band"
+      ],
+      "directors": [],
+      "tags": [
+        "live",
+        "danse"
+      ],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    },
+    {
+      "id": "concert-b",
+      "title": "Concert B",
+      "description": "Deuxième concert de salegy de Rakoto Band, ambiance live et danse.",
+      "type": "concert",
+      "genres": [
+        "salegy"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [
+        "Rakoto Band"
+      ],
+      "directors": [
+        "2",
+        "0",
+        "2",
+        "6",
+        "-",
+        "0",
+        "5",
+        "-",
+        "2",
+        "0",
+        "T",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        "Z"
+      ],
+      "tags": [
+        "live",
+        "danse"
+      ],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    },
+    {
+      "id": "concert-c",
+      "title": "Concert C",
+      "description": "Nouveau concert de salegy par Njaka, sorti cette semaine.",
+      "type": "concert",
+      "genres": [
+        "salegy"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [
+        "Njaka"
+      ],
+      "directors": [
+        "2",
+        "0",
+        "2",
+        "6",
+        "-",
+        "0",
+        "6",
+        "-",
+        "0",
+        "5",
+        "T",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        "Z"
+      ],
+      "tags": [
+        "live"
+      ],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    },
+    {
+      "id": "concert-d",
+      "title": "Concert D",
+      "description": "Spectacle de hira gasy traditionnel avec la troupe Tarika.",
+      "type": "concert",
+      "genres": [
+        "hira gasy"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [
+        "Tarika"
+      ],
+      "directors": [
+        "2",
+        "0",
+        "2",
+        "6",
+        "-",
+        "0",
+        "2",
+        "-",
+        "1",
+        "0",
+        "T",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        "Z"
+      ],
+      "tags": [
+        "tradition"
+      ],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    },
+    {
+      "id": "film-c",
+      "title": "Film C",
+      "description": "Un drame familial français sur la mémoire et la transmission.",
+      "type": "film",
+      "genres": [
+        "drame"
+      ],
+      "categories": [],
+      "language": "fr",
+      "artists": [],
+      "directors": [
+        "Jean Dupont"
+      ],
+      "tags": [],
+      "duration_seconds": 6600,
+      "published_at": "2025-11-01T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    },
+    {
+      "id": "doc-e",
+      "title": "Les baleines de Sainte-Marie",
+      "description": "Documentaire sur les baleines à bosse au large de Sainte-Marie.",
+      "type": "documentaire",
+      "genres": [
+        "documentaire",
+        "nature"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [],
+      "directors": [
+        "Lalao R."
+      ],
+      "tags": [],
+      "duration_seconds": 3000,
+      "published_at": "2026-01-15T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    },
+    {
+      "id": "premium-f",
+      "title": "Concert exclusif F",
+      "description": "Concert exclusif de salegy de Rakoto Band, réservé aux abonnés.",
+      "type": "concert",
+      "genres": [
+        "salegy"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [
+        "Rakoto Band"
+      ],
+      "directors": [
+        "2",
+        "0",
+        "2",
+        "6",
+        "-",
+        "0",
+        "6",
+        "-",
+        "0",
+        "1",
+        "T",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        ":",
+        "0",
+        "0",
+        "Z"
+      ],
+      "tags": [],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "premium",
+      "is_available": true
+    },
+    {
+      "id": "retired-g",
+      "title": "Ancien concert G",
+      "description": "Concert retiré du catalogue.",
+      "type": "concert",
+      "genres": [
+        "salegy"
+      ],
+      "categories": [],
+      "language": "mg",
+      "artists": [
+        "Rakoto Band"
+      ],
+      "directors": [],
+      "tags": [],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "free",
+      "is_available": false
+    },
+    {
+      "id": "empty-h",
+      "title": "Vidéo H",
+      "description": "",
+      "type": null,
+      "genres": [],
+      "categories": [],
+      "language": null,
+      "artists": [],
+      "directors": [],
+      "tags": [],
+      "duration_seconds": 5400,
+      "published_at": "2026-03-01T00:00:00Z",
+      "access": "free",
+      "is_available": true
+    }
+  ]
+}

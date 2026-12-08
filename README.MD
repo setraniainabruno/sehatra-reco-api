@@ -53,16 +53,36 @@ The worked examples of the document (Concert A / B / Film C, P1 / P2 / P3, the 6
 ## Project layout
 
 ```
-sehatra_reco-api/
-├── manage.py
-├── requirements.txt   
-├── config/                     
-└── src/
-    ├── container.py              
-    └── recommender/
-        ├── domain/
-        ├── application/         
-        ├── infrastructure/       
-        ├── presentation/rest/   
-        └── tests/
+src/
+├── container.py              # Composition root (injection des dépendances concrètes)
+└── recommender/
+    ├── __init__.py
+    ├── apps.py               # AppConfig Django
+    ├── domain/               # Couche métier (cœur, indépendante de Django)
+    │   ├── __init__.py
+    │   ├── config.py         # PopularityConfig (paramètres tunables)
+    │   ├── entities.py       # Interaction, Content (entités)
+    │   ├── exceptions.py     # RecommenderError, InvalidConfiguration, NotEnoughDataError
+    │   ├── signals.py        # utc, clamp01, age_days, decay, recency_weight, effective_progress
+    │   ├── value_objects.py  # Reaction (enum), EngineWeights
+    │   └── engines/
+    │       ├── __init__.py
+    │       └── popularity.py # Algorithme de popularité (collect_stats, raw_score, min_max, popularity_scores, has_activity)
+    ├── application/          # Cas d'usage
+    │   ├── __init__.py
+    │   ├── dto.py            # TrendingRequest (DTO d'entrée)
+    │   └── use_cases.py      # GetTrending (orchestration du calcul)
+    ├── infrastructure/       # Adaptateurs techniques (vide, pas de BDD)
+    │   └── __init__.py
+    ├── presentation/         # Couche de présentation (REST)
+    │   ├── __init__.py
+    │   └── rest/
+    │       ├── __init__.py
+    │       ├── views.py      # TrendingView, HealthView
+    │       ├── serializers.py# Validation d'entrée / serialisation de sortie
+    │       ├── urls.py       # Routes REST
+    │       └── openapi.py    # Documentation OpenAPI (drf-spectacular)
+    └── tests/
+        ├── __init__.py
+        └── test_popularity.py # 7 tests unitaires du moteur
 ```
